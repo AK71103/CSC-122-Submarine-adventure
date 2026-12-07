@@ -252,13 +252,13 @@ First, let's give our submarine some sort of strength it can upgrade.
 To do this, we'll need breakable walls.
 
 
-
+```
    ##
    ##
   @X 
    X 
 #####
- 
+``` 
 inspect
 This wall has a durability of 3
 
