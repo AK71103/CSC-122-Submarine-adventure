@@ -236,8 +236,50 @@ Lever 4 used! Corrsponding doors have closed
  \  |
 #####
 
+
+
 ```
 
 
 
+# Portfolio 3
+To wrap up our game, we want to have some sense of long term progression. To do that, we're going to implement an upgrade system, and the ability to save our game.
 
+
+
+First, let's give our submarine some sort of strength it can upgrade.
+
+To do this, we'll need breakable walls.
+
+
+
+   ##
+   ##
+  @X 
+   X 
+#####
+ 
+inspect
+This wall has a durability of 3
+
+
+When the player is near a breakable wall, they may inspect to see a durability value for that wall. If the player's "strength" stat is >= that durability, the wall is destroyed, becoming open ocean. Otherwise, it acts like a wall.
+
+
+
+When the player returns to the surface, they may spend their money on upgrades.
+
+Increase oxygen supply
+Increase camera range
+Increase strength
+
+
+When on the surface, the player's existing stats should be displayed, then they should be given an option to purchase one of these upgrades, spending money from the total amount they've earned so far.
+
+
+
+Finally, while on the surface, the player may choose to save their game. This should create a file, which saves the player's current position, stats, money, and the state of the world. The last bit means that it keeps track of which treasures have been collected, the state of each lever/door, and if a breakable wall has been destroyed.
+
+
+
+When the player closes the program and relaunches it, they will be given the option to load a save, which should return them to exactly where they left off.
